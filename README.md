@@ -38,6 +38,6 @@ A concept for an inclusive, voice-based e-commerce experience designed to improv
 
 ## Get in Touch
 
-- Portfolio: [bagjadev.com](https://bagjadev.com)
+- Portfolio: [bagjadev.com](https://bakjah.github.io/me/)
 - LinkedIn: [LINKEDIN](https://www.linkedin.com/in/moch-bagja-fadhillah-0783a8306/)
 - GitHub: [@Bakjah](https://github.com/Bakjah)
